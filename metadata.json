@@ -1,0 +1,6 @@
+{
+  "name": "Vidya Vihar Inter College",
+  "description": "Official bilingual website for Vidya Vihar Inter College (विद्या विहार इण्टर कॉलेज), Salharpur, Rasoolabad, Varanasi, Uttar Pradesh – 221007.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

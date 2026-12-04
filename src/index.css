@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Poppins", "Noto Sans Devanagari", system-ui, sans-serif;
+  --font-sans: "Nunito", "Noto Sans Devanagari", system-ui, sans-serif;
+  --font-devanagari: "Noto Sans Devanagari", "Poppins", sans-serif;
+
+  --color-maroon: #8B1E2D;
+  --color-maroon-dark: #6D1521;
+  --color-gold: #F4C542;
+  --color-gold-dark: #D9A923;
+  --color-forest: #176B45;
+  --color-forest-dark: #104E32;
+  --color-cream: #FFF9E9;
+  --color-cream-muted: #F5EEDB;
+  --color-charcoal: #292929;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: #292929;
+    background-color: #FFF9E9;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+
+  :lang(hi) {
+    font-family: var(--font-devanagari);
+  }
+}
+
+.font-heading {
+  font-family: var(--font-display);
+}
+
+.font-hindi {
+  font-family: var(--font-devanagari);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
